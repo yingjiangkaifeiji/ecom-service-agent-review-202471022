@@ -109,7 +109,7 @@ for i, (n, t, s) in enumerate(metrics):
     text(c, t, x, H - 372, 14, HexColor("#d7e9e1"))
     text(c, s, x, H - 396, 11, HexColor("#8fc2b2"))
 text(c, "“不是做一个会聊天的窗口，而是让每条回答都能指到来源、条款和生效区间。”", M, 112, 17, HexColor("#d7e9e1"))
-text(c, "报告 15 页（正文 9 页）｜离线助手｜42 题评测｜演示视频", M, 70, 11, HexColor("#8fc2b2"))
+text(c, "报告 15 页（正文 9 页）｜离线助手｜42 题评测｜演讲稿", M, 70, 11, HexColor("#8fc2b2"))
 c.showPage()
 
 # Slide 2
