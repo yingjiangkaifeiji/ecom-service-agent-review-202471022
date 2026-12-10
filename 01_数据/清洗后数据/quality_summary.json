@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-10T19:25:34",
+  "tickets": {
+    "raw_rows": 2734,
+    "unique_rows": 2731,
+    "duplicate_rows": 3,
+    "duplicate_ids": [
+      "T00001",
+      "T00002",
+      "T00003"
+    ],
+    "first_breach_pct_raw": 13.35,
+    "first_breach_pct_clean": 13.37,
+    "resolve_breach_pct_raw": 71.47,
+    "resolve_breach_pct_clean": 71.48,
+    "date_min": "2025-06-01",
+    "date_max": "2026-11-30"
+  },
+  "reviews": {
+    "rows": 3590,
+    "negative": 1466,
+    "negative_pct": 40.84,
+    "blank": 287,
+    "blank_pct": 7.99,
+    "blank_negative": 118,
+    "irony": 624,
+    "irony_negative": 505,
+    "fake_cluster": 8,
+    "fake_cluster_pct_of_five": 0.75,
+    "star_mean": 3.0786,
+    "star_mean_without_fake": 3.0743
+  },
+  "reviews_ext": {
+    "rows": 500,
+    "negative": 175,
+    "negative_pct": 35.0,
+    "blank": 26,
+    "blank_negative": 11,
+    "irony": 74,
+    "fake_cluster": 12,
+    "star_mean": 3.29,
+    "star_mean_without_fake": 3.248
+  }
+}

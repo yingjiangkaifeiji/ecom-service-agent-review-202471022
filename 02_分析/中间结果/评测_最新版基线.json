@@ -1,0 +1,80 @@
+[
+  {
+    "qid": "V01",
+    "type": "version",
+    "question": "2026年3月买的东西还能无理由退吗？",
+    "expected_intent": "return",
+    "expected_version": "v1",
+    "expected_refused": false,
+    "must_include": "7 天",
+    "got_intent": "return",
+    "got_version": "v2.1",
+    "pass": false,
+    "answer": "【结论】签收后 15 天内可以无理由退货；换货期限为 30 天。\n【依据】《售后政策_v2.1_2026-12.docx》一、退换货期限：“签收后 15 天内可无理由退货，30 天内可换货。”\n【适用版本】v2.1（现行）；生效区间 2026-12-01 起"
+  },
+  {
+    "qid": "V02",
+    "type": "version",
+    "question": "2026年5月买的东西还能无理由退吗？",
+    "expected_intent": "return",
+    "expected_version": "v2",
+    "expected_refused": false,
+    "must_include": "15 天",
+    "got_intent": "return",
+    "got_version": "v2.1",
+    "pass": false,
+    "answer": "【结论】签收后 15 天内可以无理由退货；换货期限为 30 天。\n【依据】《售后政策_v2.1_2026-12.docx》一、退换货期限：“签收后 15 天内可无理由退货，30 天内可换货。”\n【适用版本】v2.1（现行）；生效区间 2026-12-01 起"
+  },
+  {
+    "qid": "V03",
+    "type": "version",
+    "question": "2026年3月物流延误60小时怎么赔？",
+    "expected_intent": "logistics",
+    "expected_version": "v1",
+    "expected_refused": false,
+    "must_include": "72 小时|5%",
+    "got_intent": "logistics",
+    "got_version": "v2.1",
+    "pass": false,
+    "answer": "【结论】物流延误超过 48 小时，赔付订单金额的 8%。\n【依据】《售后政策_v2.1_2026-12.docx》三、物流赔付：“物流延误超过 48 小时，赔付订单金额的 8%。”\n【适用版本】v2.1（现行）；生效区间 2026-12-01 起"
+  },
+  {
+    "qid": "V04",
+    "type": "version",
+    "question": "2026年5月物流延误60小时怎么赔？",
+    "expected_intent": "logistics",
+    "expected_version": "v2",
+    "expected_refused": false,
+    "must_include": "48 小时|8%",
+    "got_intent": "logistics",
+    "got_version": "v2.1",
+    "pass": false,
+    "answer": "【结论】物流延误超过 48 小时，赔付订单金额的 8%。\n【依据】《售后政策_v2.1_2026-12.docx》三、物流赔付：“物流延误超过 48 小时，赔付订单金额的 8%。”\n【适用版本】v2.1（现行）；生效区间 2026-12-01 起"
+  },
+  {
+    "qid": "V05",
+    "type": "version",
+    "question": "2026年11月金卡会员退货运费谁承担？",
+    "expected_intent": "freight_gold",
+    "expected_version": "v2",
+    "expected_refused": false,
+    "must_include": "商家",
+    "got_intent": "freight_gold",
+    "got_version": "v2.1",
+    "pass": false,
+    "answer": "【结论】非质量问题，金卡及以上会员由商家承担，但单笔不超过 20 元。\n【依据】《售后政策_v2.1_2026-12.docx》二、运费承担：“非质量问题：金卡及以上会员由商家承担运费，但单笔不超过 20 元（v2.1 调整，v2.0 为全额承担）。”\n【适用版本】v2.1（现行）；生效区间 2026-12-01 起"
+  },
+  {
+    "qid": "V06",
+    "type": "version",
+    "question": "2026年12月金卡会员退货运费谁承担？",
+    "expected_intent": "freight_gold",
+    "expected_version": "v2.1",
+    "expected_refused": false,
+    "must_include": "20 元",
+    "got_intent": "freight_gold",
+    "got_version": "v2.1",
+    "pass": true,
+    "answer": "【结论】非质量问题，金卡及以上会员由商家承担，但单笔不超过 20 元。\n【依据】《售后政策_v2.1_2026-12.docx》二、运费承担：“非质量问题：金卡及以上会员由商家承担运费，但单笔不超过 20 元（v2.1 调整，v2.0 为全额承担）。”\n【适用版本】v2.1（现行）；生效区间 2026-12-01 起"
+  }
+]

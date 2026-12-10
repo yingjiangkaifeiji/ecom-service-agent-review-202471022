@@ -1,0 +1,21 @@
+﻿指标,值,来源文件,生成脚本,复现命令,报告位置
+工单原始行数,2734,01_数据/清洗后数据/quality_summary.json,01_ingest.py,python3 01_ingest.py,表2
+工单去重后行数,2731,01_数据/清洗后数据/quality_summary.json,01_ingest.py,python3 01_ingest.py,表2
+重复工单,3,01_数据/清洗后数据/tickets_duplicates.csv,01_ingest.py,python3 01_ingest.py,表2
+首响超时率,13.35/13.37,01_数据/清洗后数据/quality_summary.json,01_ingest.py,python3 01_ingest.py,表2
+解决超时率,71.47/71.48,01_数据/清洗后数据/quality_summary.json,01_ingest.py,python3 01_ingest.py,表2
+主表评价/差评,3590/1466,02_分析/中间结果/分析摘要.json,04_analysis.py,python3 04_analysis.py,表3、表4
+差评率,40.84%,02_分析/中间结果/分析摘要.json,04_analysis.py,python3 04_analysis.py,表3
+空文本/其中差评,287/118,01_数据/清洗后数据/quality_summary.json,01_ingest.py,python3 01_ingest.py,表2
+反讽/其中差评,624/505,01_数据/清洗后数据/quality_summary.json,01_ingest.py,python3 01_ingest.py,表2
+刷单强证据,8（0.75%）,02_分析/中间结果/刷单影响.csv,04_analysis.py,python3 04_analysis.py,表2
+主表星级均值,3.0786→3.0743,02_分析/中间结果/刷单影响.csv,04_analysis.py,python3 04_analysis.py,表2
+12 月增量,500/175/35.00%,01_数据/清洗后数据/quality_summary.json,01_ingest.py,python3 01_ingest.py,表4
+12 月刷单,12（7.14%）,02_分析/中间结果/刷单影响.csv,04_analysis.py,python3 04_analysis.py,表2
+主表六类归因,362/343/282/199/162/118,02_分析/中间结果/归因_主表.csv,04_analysis.py,python3 04_analysis.py,表4
+12 月六类归因,34/41/63/26/0/11,02_分析/中间结果/归因_12月.csv,04_analysis.py,python3 04_analysis.py,表4
+服务+履约,48.09%/42.86%,02_分析/中间结果/分析摘要.json,04_analysis.py,python3 04_analysis.py,表10
+人工一致率,28/30=93.33%,02_分析/人工标注/人工基准汇总.json,02_baseline.py,python3 02_baseline.py,表6
+知识库/差异/卡,33/10/4,02_分析/中间结果/知识库摘要.json,03_knowledge.py,python3 03_knowledge.py,表5
+评测,24/8/10/8,02_分析/中间结果/评测汇总.json,06_eval.py,node 06_eval.py,表6
+最新版基线,1/6,02_分析/中间结果/评测_最新版基线.json,06_eval.py,node 06_eval.py,表6

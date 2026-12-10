@@ -1,0 +1,4 @@
+﻿ticket_id,create_date,channel,issue_type,first_response_h,resolve_h,sla_hours,sla_breach,escalated,csat,dup_reason
+T00001,2025-06-01,在线客服,价格,4.1,25.8,8,是,否,,ticket_id 重复；字段逐列比对后与首行一致
+T00002,2025-06-01,电话,服务态度,3.8,1.1,4,否,否,,ticket_id 重复；字段逐列比对后与首行一致
+T00003,2025-06-01,电话,功能,4.2,45.7,24,是,否,5.0,ticket_id 重复；字段逐列比对后与首行一致

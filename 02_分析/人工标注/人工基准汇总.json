@@ -1,0 +1,28 @@
+{
+  "sample_size": 30,
+  "month": "2026-05",
+  "label_distribution": {
+    "服务响应": 8,
+    "履约时效": 8,
+    "质量与破损": 7,
+    "描述偏差": 5,
+    "证据不足": 2
+  },
+  "irony_count": 9,
+  "blank_count": 2,
+  "agreement": 28,
+  "agreement_pct": 93.33,
+  "error_pct": 6.67,
+  "differences": [
+    {
+      "review_id": "V02221",
+      "primary_label": "描述偏差",
+      "assistant_label": "退换流程"
+    },
+    {
+      "review_id": "V02296",
+      "primary_label": "描述偏差",
+      "assistant_label": "退换流程"
+    }
+  ]
+}

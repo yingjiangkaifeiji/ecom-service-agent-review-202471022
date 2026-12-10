@@ -1,0 +1,25 @@
+{
+  "numeric": {
+    "total": 45,
+    "passed": 45,
+    "failed": []
+  },
+  "format": {
+    "total": 24,
+    "passed": 24,
+    "failed": []
+  },
+  "starts": {
+    "一、总体介绍": 3,
+    "二、数据分析": 4,
+    "三、数据可视化": 7,
+    "四、运行结果及总结分析": 9,
+    "五、感想及体会": 11,
+    "附录 A": 12,
+    "附录 B": 13,
+    "附录 C": 14
+  },
+  "pdf_pages": 15,
+  "body_pages": 9,
+  "reflection_chars": 434
+}

@@ -1,0 +1,30 @@
+{
+  "normal": {
+    "pass": 10,
+    "total": 10
+  },
+  "version": {
+    "pass": 6,
+    "total": 6
+  },
+  "conflict": {
+    "pass": 4,
+    "total": 4
+  },
+  "refusal": {
+    "pass": 4,
+    "total": 4
+  },
+  "stress": {
+    "pass": 10,
+    "total": 10
+  },
+  "blind": {
+    "pass": 8,
+    "total": 8
+  },
+  "design": {
+    "pass": 24,
+    "total": 24
+  }
+}

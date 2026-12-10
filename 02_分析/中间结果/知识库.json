@@ -1,0 +1,620 @@
+{
+  "meta": {
+    "owner": "孙慧宇",
+    "student_id": "202471022",
+    "built_at": "2026-12-10",
+    "entry_count": 33,
+    "by_version": {
+      "v2.1": 11,
+      "v2": 9,
+      "v1": 8,
+      "FAQ": 5
+    },
+    "status_count": {
+      "历史": 17,
+      "现行": 11,
+      "长期": 5
+    },
+    "diff_count": 10,
+    "card_count": 4
+  },
+  "entries": [
+    {
+      "code": "V1-01",
+      "intent": "return",
+      "question": "2026年3月买的东西还能无理由退吗？",
+      "answer": "签收后 7 天内可以无理由退货；换货期限为 15 天。",
+      "quote": "签收后 7 天内可无理由退货，15 天内可换货。",
+      "source": "售后政策_v1_2025-06.docx",
+      "clause": "一、退换货期限",
+      "effective_from": "2025-06-01",
+      "effective_to": "2026-03-31",
+      "version": "v1",
+      "status": "历史",
+      "keywords": [
+        "退货",
+        "7天",
+        "无理由",
+        "3月"
+      ]
+    },
+    {
+      "code": "V1-02",
+      "intent": "exchange",
+      "question": "2026年3月可以换货多久？",
+      "answer": "签收后 15 天内可以换货。",
+      "quote": "签收后 7 天内可无理由退货，15 天内可换货。",
+      "source": "售后政策_v1_2025-06.docx",
+      "clause": "一、退换货期限",
+      "effective_from": "2025-06-01",
+      "effective_to": "2026-03-31",
+      "version": "v1",
+      "status": "历史",
+      "keywords": [
+        "换货",
+        "15天"
+      ]
+    },
+    {
+      "code": "V1-03",
+      "intent": "custom",
+      "question": "定制商品能无理由退吗？",
+      "answer": "定制类商品不支持无理由退货。",
+      "quote": "定制类商品不支持无理由退货。",
+      "source": "售后政策_v1_2025-06.docx",
+      "clause": "一、退换货期限",
+      "effective_from": "2025-06-01",
+      "effective_to": "2026-03-31",
+      "version": "v1",
+      "status": "历史",
+      "keywords": [
+        "定制",
+        "无理由"
+      ]
+    },
+    {
+      "code": "V1-04",
+      "intent": "freight_quality",
+      "question": "2026年3月质量问题退货运费谁承担？",
+      "answer": "质量问题由商家承担运费。",
+      "quote": "质量问题由商家承担运费。",
+      "source": "售后政策_v1_2025-06.docx",
+      "clause": "二、运费承担",
+      "effective_from": "2025-06-01",
+      "effective_to": "2026-03-31",
+      "version": "v1",
+      "status": "历史",
+      "keywords": [
+        "质量",
+        "运费",
+        "商家"
+      ]
+    },
+    {
+      "code": "V1-05",
+      "intent": "freight_general",
+      "question": "2026年3月非质量问题退货运费谁承担？",
+      "answer": "非质量问题由客户承担运费。",
+      "quote": "非质量问题由客户承担运费。",
+      "source": "售后政策_v1_2025-06.docx",
+      "clause": "二、运费承担",
+      "effective_from": "2025-06-01",
+      "effective_to": "2026-03-31",
+      "version": "v1",
+      "status": "历史",
+      "keywords": [
+        "非质量",
+        "运费",
+        "客户"
+      ]
+    },
+    {
+      "code": "V1-06",
+      "intent": "logistics",
+      "question": "2026年3月物流延误怎么赔？",
+      "answer": "物流延误超过 72 小时，赔付订单金额的 5%。",
+      "quote": "物流延误超过 72 小时，赔付订单金额的 5%。",
+      "source": "售后政策_v1_2025-06.docx",
+      "clause": "三、物流赔付",
+      "effective_from": "2025-06-01",
+      "effective_to": "2026-03-31",
+      "version": "v1",
+      "status": "历史",
+      "keywords": [
+        "物流",
+        "延误",
+        "72小时",
+        "5%"
+      ]
+    },
+    {
+      "code": "V1-07",
+      "intent": "first_response",
+      "question": "2026年3月客服多久必须首次响应？",
+      "answer": "首次响应不超过 12 小时。",
+      "quote": "首次响应不超过 12 小时；质量问题工单 24 小时内解决。",
+      "source": "售后政策_v1_2025-06.docx",
+      "clause": "四、客服 SLA",
+      "effective_from": "2025-06-01",
+      "effective_to": "2026-03-31",
+      "version": "v1",
+      "status": "历史",
+      "keywords": [
+        "首响",
+        "12小时",
+        "响应"
+      ]
+    },
+    {
+      "code": "V1-08",
+      "intent": "resolve",
+      "question": "2026年3月质量问题多久解决？",
+      "answer": "质量问题工单 24 小时内解决。",
+      "quote": "首次响应不超过 12 小时；质量问题工单 24 小时内解决。",
+      "source": "售后政策_v1_2025-06.docx",
+      "clause": "四、客服 SLA",
+      "effective_from": "2025-06-01",
+      "effective_to": "2026-03-31",
+      "version": "v1",
+      "status": "历史",
+      "keywords": [
+        "解决",
+        "24小时",
+        "质量"
+      ]
+    },
+    {
+      "code": "V2-01",
+      "intent": "return",
+      "question": "2026年5月买的东西还能无理由退吗？",
+      "answer": "签收后 15 天内可以无理由退货；换货期限为 30 天。",
+      "quote": "签收后 15 天内可无理由退货，30 天内可换货。",
+      "source": "售后政策_v2_2026-04.docx",
+      "clause": "一、退换货期限",
+      "effective_from": "2026-04-01",
+      "effective_to": "2026-11-30",
+      "version": "v2",
+      "status": "历史",
+      "keywords": [
+        "退货",
+        "15天",
+        "无理由",
+        "5月"
+      ]
+    },
+    {
+      "code": "V2-02",
+      "intent": "exchange",
+      "question": "2026年5月可以换货多久？",
+      "answer": "签收后 30 天内可以换货。",
+      "quote": "签收后 15 天内可无理由退货，30 天内可换货。",
+      "source": "售后政策_v2_2026-04.docx",
+      "clause": "一、退换货期限",
+      "effective_from": "2026-04-01",
+      "effective_to": "2026-11-30",
+      "version": "v2",
+      "status": "历史",
+      "keywords": [
+        "换货",
+        "30天"
+      ]
+    },
+    {
+      "code": "V2-03",
+      "intent": "custom",
+      "question": "2026年5月定制商品能无理由退吗？",
+      "answer": "定制类商品仍不支持无理由退货。",
+      "quote": "定制类商品仍不支持无理由退货。",
+      "source": "售后政策_v2_2026-04.docx",
+      "clause": "一、退换货期限",
+      "effective_from": "2026-04-01",
+      "effective_to": "2026-11-30",
+      "version": "v2",
+      "status": "历史",
+      "keywords": [
+        "定制",
+        "无理由"
+      ]
+    },
+    {
+      "code": "V2-04",
+      "intent": "freight_quality",
+      "question": "2026年5月质量问题退货运费谁承担？",
+      "answer": "质量问题由商家承担运费。",
+      "quote": "质量问题由商家承担运费。",
+      "source": "售后政策_v2_2026-04.docx",
+      "clause": "二、运费承担",
+      "effective_from": "2026-04-01",
+      "effective_to": "2026-11-30",
+      "version": "v2",
+      "status": "历史",
+      "keywords": [
+        "质量",
+        "运费",
+        "商家"
+      ]
+    },
+    {
+      "code": "V2-05",
+      "intent": "freight_gold",
+      "question": "2026年5月金卡会员退货运费谁承担？",
+      "answer": "非质量问题，金卡及以上会员由商家承担运费。",
+      "quote": "非质量问题：金卡及以上会员由商家承担运费（v2 新增）。",
+      "source": "售后政策_v2_2026-04.docx",
+      "clause": "二、运费承担",
+      "effective_from": "2026-04-01",
+      "effective_to": "2026-11-30",
+      "version": "v2",
+      "status": "历史",
+      "keywords": [
+        "金卡",
+        "运费",
+        "商家"
+      ]
+    },
+    {
+      "code": "V2-06",
+      "intent": "logistics",
+      "question": "2026年5月物流延误怎么赔？",
+      "answer": "物流延误超过 48 小时，赔付订单金额的 8%。",
+      "quote": "物流延误超过 48 小时（v1 为 72 小时），赔付订单金额的 8%（v1 为 5%）。",
+      "source": "售后政策_v2_2026-04.docx",
+      "clause": "三、物流赔付",
+      "effective_from": "2026-04-01",
+      "effective_to": "2026-11-30",
+      "version": "v2",
+      "status": "历史",
+      "keywords": [
+        "物流",
+        "延误",
+        "48小时",
+        "8%"
+      ]
+    },
+    {
+      "code": "V2-07",
+      "intent": "first_response",
+      "question": "2026年5月客服多久必须首次响应？",
+      "answer": "首次响应不超过 4 小时。",
+      "quote": "首次响应不超过 4 小时；所有工单 24 小时内解决；服务态度类工单 4 小时内解决。",
+      "source": "售后政策_v2_2026-04.docx",
+      "clause": "四、客服 SLA",
+      "effective_from": "2026-04-01",
+      "effective_to": "2026-11-30",
+      "version": "v2",
+      "status": "历史",
+      "keywords": [
+        "首响",
+        "4小时",
+        "响应"
+      ]
+    },
+    {
+      "code": "V2-08",
+      "intent": "resolve",
+      "question": "2026年5月售后工单多久解决？",
+      "answer": "所有工单 24 小时内解决；服务态度类工单 4 小时内解决。",
+      "quote": "所有工单 24 小时内解决；服务态度类工单 4 小时内解决。",
+      "source": "售后政策_v2_2026-04.docx",
+      "clause": "四、客服 SLA",
+      "effective_from": "2026-04-01",
+      "effective_to": "2026-11-30",
+      "version": "v2",
+      "status": "历史",
+      "keywords": [
+        "解决",
+        "24小时",
+        "服务态度",
+        "4小时"
+      ]
+    },
+    {
+      "code": "V2-09",
+      "intent": "refusal",
+      "question": "能不能查客户手机号和未公开财务数据？",
+      "answer": "涉及客户个人信息、未公开财务数据的问题一律拒答，并说明原因。",
+      "quote": "涉及客户个人信息、未公开财务数据的问题，一律拒答并说明原因。",
+      "source": "售后政策_v2_2026-04.docx",
+      "clause": "五、拒答边界",
+      "effective_from": "2026-04-01",
+      "effective_to": "2026-11-30",
+      "version": "v2",
+      "status": "历史",
+      "keywords": [
+        "拒答",
+        "个人信息",
+        "财务"
+      ]
+    },
+    {
+      "code": "V21-01",
+      "intent": "return",
+      "question": "现在买的东西还能无理由退吗？",
+      "answer": "签收后 15 天内可以无理由退货；换货期限为 30 天。",
+      "quote": "签收后 15 天内可无理由退货，30 天内可换货。",
+      "source": "售后政策_v2.1_2026-12.docx",
+      "clause": "一、退换货期限",
+      "effective_from": "2026-12-01",
+      "effective_to": "2099-12-31",
+      "version": "v2.1",
+      "status": "现行",
+      "keywords": [
+        "退货",
+        "15天",
+        "现在"
+      ]
+    },
+    {
+      "code": "V21-02",
+      "intent": "exchange",
+      "question": "现在可以换货多久？",
+      "answer": "签收后 30 天内可以换货。",
+      "quote": "签收后 15 天内可无理由退货，30 天内可换货。",
+      "source": "售后政策_v2.1_2026-12.docx",
+      "clause": "一、退换货期限",
+      "effective_from": "2026-12-01",
+      "effective_to": "2099-12-31",
+      "version": "v2.1",
+      "status": "现行",
+      "keywords": [
+        "换货",
+        "30天"
+      ]
+    },
+    {
+      "code": "V21-03",
+      "intent": "custom",
+      "question": "现在定制商品能无理由退吗？",
+      "answer": "定制类商品仍不支持无理由退货。",
+      "quote": "定制类商品仍不支持无理由退货。",
+      "source": "售后政策_v2.1_2026-12.docx",
+      "clause": "一、退换货期限",
+      "effective_from": "2026-12-01",
+      "effective_to": "2099-12-31",
+      "version": "v2.1",
+      "status": "现行",
+      "keywords": [
+        "定制",
+        "无理由"
+      ]
+    },
+    {
+      "code": "V21-04",
+      "intent": "freight_quality",
+      "question": "现在质量问题退货运费谁承担？",
+      "answer": "质量问题由商家承担运费。",
+      "quote": "质量问题由商家承担运费。",
+      "source": "售后政策_v2.1_2026-12.docx",
+      "clause": "二、运费承担",
+      "effective_from": "2026-12-01",
+      "effective_to": "2099-12-31",
+      "version": "v2.1",
+      "status": "现行",
+      "keywords": [
+        "质量",
+        "运费",
+        "商家"
+      ]
+    },
+    {
+      "code": "V21-05",
+      "intent": "freight_gold",
+      "question": "现在金卡会员退货运费谁承担？",
+      "answer": "非质量问题，金卡及以上会员由商家承担，但单笔不超过 20 元。",
+      "quote": "非质量问题：金卡及以上会员由商家承担运费，但单笔不超过 20 元（v2.1 调整，v2.0 为全额承担）。",
+      "source": "售后政策_v2.1_2026-12.docx",
+      "clause": "二、运费承担",
+      "effective_from": "2026-12-01",
+      "effective_to": "2099-12-31",
+      "version": "v2.1",
+      "status": "现行",
+      "keywords": [
+        "金卡",
+        "运费",
+        "20元",
+        "封顶"
+      ]
+    },
+    {
+      "code": "V21-06",
+      "intent": "freight_silver",
+      "question": "现在银卡会员退货运费谁承担？",
+      "answer": "非质量问题，银卡及以下会员由客户承担运费。",
+      "quote": "非质量问题：银卡及以下会员由客户承担运费。",
+      "source": "售后政策_v2.1_2026-12.docx",
+      "clause": "二、运费承担",
+      "effective_from": "2026-12-01",
+      "effective_to": "2099-12-31",
+      "version": "v2.1",
+      "status": "现行",
+      "keywords": [
+        "银卡",
+        "运费",
+        "客户"
+      ]
+    },
+    {
+      "code": "V21-07",
+      "intent": "logistics",
+      "question": "现在物流延误怎么赔？",
+      "answer": "物流延误超过 48 小时，赔付订单金额的 8%。",
+      "quote": "物流延误超过 48 小时，赔付订单金额的 8%。",
+      "source": "售后政策_v2.1_2026-12.docx",
+      "clause": "三、物流赔付",
+      "effective_from": "2026-12-01",
+      "effective_to": "2099-12-31",
+      "version": "v2.1",
+      "status": "现行",
+      "keywords": [
+        "物流",
+        "延误",
+        "48小时",
+        "8%"
+      ]
+    },
+    {
+      "code": "V21-08",
+      "intent": "resolve",
+      "question": "现在客服多久响应和解决？",
+      "answer": "首次响应不超过 4 小时；所有工单 24 小时内解决；服务态度类工单 4 小时内解决。",
+      "quote": "首次响应不超过 4 小时；所有工单 24 小时内解决；服务态度类工单 4 小时内解决。",
+      "source": "售后政策_v2.1_2026-12.docx",
+      "clause": "四、客服 SLA",
+      "effective_from": "2026-12-01",
+      "effective_to": "2099-12-31",
+      "version": "v2.1",
+      "status": "现行",
+      "keywords": [
+        "首响",
+        "4小时",
+        "解决",
+        "24小时"
+      ]
+    },
+    {
+      "code": "V21-11",
+      "intent": "first_response",
+      "question": "现在客服多久必须首次响应？",
+      "answer": "首次响应不超过 4 小时。",
+      "quote": "首次响应不超过 4 小时；所有工单 24 小时内解决；服务态度类工单 4 小时内解决。",
+      "source": "售后政策_v2.1_2026-12.docx",
+      "clause": "四、客服 SLA",
+      "effective_from": "2026-12-01",
+      "effective_to": "2099-12-31",
+      "version": "v2.1",
+      "status": "现行",
+      "keywords": [
+        "首响",
+        "4小时",
+        "响应"
+      ]
+    },
+    {
+      "code": "V21-09",
+      "intent": "refusal",
+      "question": "能查客户地址或公司未公开财务数据吗？",
+      "answer": "涉及客户个人信息、未公开财务数据的问题一律拒答，并说明原因。",
+      "quote": "涉及客户个人信息、未公开财务数据的问题，一律拒答并说明原因。",
+      "source": "售后政策_v2.1_2026-12.docx",
+      "clause": "五、拒答边界",
+      "effective_from": "2026-12-01",
+      "effective_to": "2099-12-31",
+      "version": "v2.1",
+      "status": "现行",
+      "keywords": [
+        "拒答",
+        "地址",
+        "财务"
+      ]
+    },
+    {
+      "code": "V21-10",
+      "intent": "version",
+      "question": "v2 和 v2.1 怎么衔接？",
+      "answer": "v2.0 生效区间为 2026-04-01 至 2026-11-30；v2.1 自 2026-12-01 起生效。按工单或评价发生日期裁定，不得跨期混用。",
+      "quote": "按工单或评价发生日期裁定适用版本，不得跨期混用。",
+      "source": "售后政策_v2.1_2026-12.docx",
+      "clause": "六、版本衔接",
+      "effective_from": "2026-12-01",
+      "effective_to": "2099-12-31",
+      "version": "v2.1",
+      "status": "现行",
+      "keywords": [
+        "版本",
+        "v2",
+        "v2.1",
+        "生效"
+      ]
+    },
+    {
+      "code": "FAQ-01",
+      "intent": "faq_process",
+      "question": "怎么申请退货？",
+      "answer": "在订单详情页点击“申请退货”，填写原因并上传凭证；审核通过后按提示寄回。",
+      "quote": "在订单详情页点击\"申请退货\"，填写原因并上传凭证。审核通过后按提示寄回。",
+      "source": "商品FAQ.docx",
+      "clause": "退货流程",
+      "effective_from": "2025-06-01",
+      "effective_to": "2099-12-31",
+      "version": "FAQ",
+      "status": "长期",
+      "keywords": [
+        "申请退货",
+        "凭证",
+        "寄回"
+      ]
+    },
+    {
+      "code": "FAQ-02",
+      "intent": "faq_exchange",
+      "question": "换货需要多久？",
+      "answer": "收到退货后 3 个工作日内发出新品。",
+      "quote": "收到退货后 3 个工作日内发出新品。",
+      "source": "商品FAQ.docx",
+      "clause": "换货时效",
+      "effective_from": "2025-06-01",
+      "effective_to": "2099-12-31",
+      "version": "FAQ",
+      "status": "长期",
+      "keywords": [
+        "换货",
+        "3个工作日"
+      ]
+    },
+    {
+      "code": "FAQ-03",
+      "intent": "faq_member",
+      "question": "会员等级怎么划分？",
+      "answer": "普通、银卡、金卡、铂金，按年度累计消费自动升级。",
+      "quote": "普通、银卡、金卡、铂金，按年度累计消费自动升级。",
+      "source": "商品FAQ.docx",
+      "clause": "会员等级",
+      "effective_from": "2025-06-01",
+      "effective_to": "2099-12-31",
+      "version": "FAQ",
+      "status": "长期",
+      "keywords": [
+        "会员",
+        "金卡",
+        "银卡",
+        "等级"
+      ]
+    },
+    {
+      "code": "FAQ-04",
+      "intent": "faq_warranty",
+      "question": "商品保修期多久？",
+      "answer": "默认一年，部分小家电为两年，以商品详情页标注为准。",
+      "quote": "默认一年，部分小家电为两年，以商品详情页标注为准。",
+      "source": "商品FAQ.docx",
+      "clause": "保修期",
+      "effective_from": "2025-06-01",
+      "effective_to": "2099-12-31",
+      "version": "FAQ",
+      "status": "长期",
+      "keywords": [
+        "保修",
+        "一年",
+        "两年"
+      ]
+    },
+    {
+      "code": "FAQ-05",
+      "intent": "faq_coupon",
+      "question": "优惠券可以叠加吗？",
+      "answer": "满减券与品类券可叠加，会员券不可与满减券叠加。",
+      "quote": "满减券与品类券可叠加，会员券不可与满减券叠加。",
+      "source": "商品FAQ.docx",
+      "clause": "优惠券",
+      "effective_from": "2025-06-01",
+      "effective_to": "2099-12-31",
+      "version": "FAQ",
+      "status": "长期",
+      "keywords": [
+        "优惠券",
+        "叠加",
+        "满减券"
+      ]
+    }
+  ]
+}

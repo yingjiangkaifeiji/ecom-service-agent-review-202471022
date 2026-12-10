@@ -1,0 +1,3 @@
+﻿sample_no,review_id,date,star,sku,text,literal_sentiment,primary_label,secondary_label,is_irony,evidence,assistant_label,annotator,annotated_at,note,match,difference_note
+5,V02221,2026-05-06,2,P043,尺码偏小，换货麻烦,负面,描述偏差,退换流程,否,“尺码偏小”是描述准确性问题；“换货麻烦”是过程摩擦，按首因归描述偏差。,退换流程,孙慧宇,2026-12-10,首因标注；遇到多因文本保留 secondary_label,不一致,人工按“尺码偏小”的首因判描述偏差；助手命中“换货”关键词判退换流程，保留人工判断。
+18,V02296,2026-05-19,1,P018,尺码偏小，换货麻烦,负面,描述偏差,退换流程,否,“尺码偏小”是描述准确性问题；“换货麻烦”是过程摩擦，按首因归描述偏差。,退换流程,孙慧宇,2026-12-10,首因标注；遇到多因文本保留 secondary_label,不一致,人工按“尺码偏小”的首因判描述偏差；助手命中“换货”关键词判退换流程，保留人工判断。
